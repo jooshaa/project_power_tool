@@ -15,7 +15,9 @@ const createTool = (req, res) => {
             if (error) {
                 return res.status(400).json({
                     error: 'error',
-                    message: "error in adding"
+                    message: "error in adding",
+                    details: error.message
+
                 })
             }
             res.json({
